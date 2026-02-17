@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -203,6 +204,7 @@
     <p>Scroll to view timeline | Hover over cards to learn more!</p>
   </footer>
   <!-- JavaScript for Mobile Tap Functionality -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   <script>
     // Get all timeline cards
     const cards = document.querySelectorAll('.timeline-card');
@@ -270,7 +272,7 @@
         const footerRect = footer.getBoundingClientRect();
 
         // desired gap between card bottom and footer top
-        const gap = 12;
+        const gap = 20;
 
         // if card bottom would intersect footer, compute overlap and shift
         const overlap = cardRect.bottom - (footerRect.top - gap);
