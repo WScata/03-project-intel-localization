@@ -1,3 +1,22 @@
+/* RTL-specific styles for the 3-column section */
+html[dir="rtl"] .container .row.flex-md-row {
+  flex-direction: row !important;
+}
+
+html[dir="rtl"] .container .row.flex-md-row > [class^="col-"] {
+  border: 2px solid #007bff; /* Blue border for visibility */
+  border-radius: 12px;
+  background: #f8f9fa;
+  margin-left: 12px;
+  margin-right: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 16px;
+  min-width: 0;
+}
+
+html[dir="rtl"] .container .row.flex-md-row > [class^="col-"]:last-child {
+  margin-left: 0;
+}
 /* ===== Global Styles ===== */
 * {
   margin: 0;
